@@ -13,6 +13,14 @@
   .btn{display:inline-block;background:#25D366;color:#fff;padding:14px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:14px}
   .kecil{font-size:14px;color:#666}
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6F9FQGWVRN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6F9FQGWVRN');
+</script>
 </head>
 <body>
 <div class="kotak">
@@ -27,7 +35,12 @@
   const teks = new URLSearchParams(location.search).get('text');
   const url = 'https://wa.me/601121290194' + (teks ? '?text=' + encodeURIComponent(teks) : '');
   document.getElementById('wa').href = url;
-  setTimeout(() => { location.replace(url); }, 1200);
+  let dah = false;
+  const pergi = () => { if (!dah) { dah = true; location.replace(url); } };
+  window.addEventListener('load', () => {
+    if (typeof gtag === 'function') gtag('event', 'minta_sebut_harga', { event_callback: pergi, event_timeout: 2000 });
+  });
+  setTimeout(pergi, 2500);
 })();
 </script>
 </body>
