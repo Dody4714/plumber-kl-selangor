@@ -41,6 +41,7 @@ h1 { margin: 0 0 10px; font-size: clamp(28px, 5vw, 42px); line-height: 1.18; col
 .card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
 .card-copy { padding: 14px 16px; }
 .card h2 { font-size: 20px; margin: 4px 0 8px; line-height: 1.35; }
+.card h2 a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .category { color: #435466; font-size: 14px; }
 .play-label { font-weight: bold; text-decoration: underline; }
 .watch { max-width: 640px; }
