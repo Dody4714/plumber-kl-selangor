@@ -128,15 +128,16 @@ header{background:#154f7c;color:#fff;padding:14px 18px;position:sticky;top:0;z-i
 .menu-toggle{display:none;background:transparent;color:#fff;border:1px solid #fff;border-radius:8px;font-size:24px;padding:2px 10px;cursor:pointer}
 
 /* HERO */
-.hero{background:#eaf8fc url('banner-plumber-kl-selangor.jpg') center/cover no-repeat;padding:clamp(40px,8vw,80px) 18px 36px;min-height:360px}
+.hero{background:linear-gradient(180deg,rgba(8,36,62,.78),rgba(8,36,62,.62) 55%,rgba(8,36,62,.8)),#103454 url('hero-latar-paip-bumbung.jpg') center/cover no-repeat;padding:clamp(40px,8vw,80px) 18px 36px;min-height:360px}
+@media (max-width:700px){.hero{background-image:linear-gradient(180deg,rgba(8,36,62,.8),rgba(8,36,62,.66) 55%,rgba(8,36,62,.82)),url('hero-latar-paip-bumbung-mobile.jpg')}}
 .hero-inner{max-width:1000px;margin:0 auto;text-align:center}
 .hero-copy{max-width:800px;margin:0 auto;padding:10px 12px;background:transparent}
-.hero-copy h1{margin:0 0 8px;color:#0f3a5a;font-size:clamp(30px,6vw,48px);line-height:1.15;text-shadow:0 0 12px #fff,0 0 4px #fff,0 6px 14px rgba(10,50,80,.35)}
-.hero-copy p{margin:0;color:#123c59;font-size:clamp(16px,2.4vw,20px);font-weight:700;text-shadow:0 0 10px #fff,0 0 3px #fff,0 3px 8px rgba(10,50,80,.3)}
+.hero-copy h1{margin:0 0 8px;color:#fff;font-size:clamp(30px,6vw,48px);line-height:1.15;text-shadow:0 2px 4px rgba(0,0,0,.55),0 6px 18px rgba(0,0,0,.45)}
+.hero-copy p{margin:0;color:#eaf6ff;font-size:clamp(16px,2.4vw,20px);font-weight:700;text-shadow:0 2px 6px rgba(0,0,0,.6)}
 .buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px auto 0;max-width:640px}
-.buttons .btn{min-height:52px;display:flex;align-items:center;justify-content:center;border-radius:14px;box-shadow:0 6px 16px rgba(26,74,100,.16);font-size:15px}
+.buttons .btn{min-height:52px;display:flex;align-items:center;justify-content:center;border-radius:14px;box-shadow:0 6px 16px rgba(0,0,0,.3);font-size:15px}
 .features{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 20px;margin-top:18px;font-weight:bold;color:#154f7c}
-.features span{background:rgba(255,255,255,.8);padding:4px 12px;border-radius:20px}
+.features span{background:rgba(255,255,255,.92);padding:4px 12px;border-radius:20px}
 
 /* BUTANG */
 .btn{display:inline-block;padding:13px 20px;border-radius:12px;text-decoration:none;font-weight:bold;text-align:center}
