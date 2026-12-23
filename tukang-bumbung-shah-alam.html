@@ -66,7 +66,7 @@ footer{padding:22px;text-align:center;color:var(--muted);font-size:.95rem;font-w
 footer p{margin:4px 0}
 .fixed-cta{position:fixed;z-index:20;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;padding:8px max(14px,calc((100vw - 960px)/2));pointer-events:none;background:linear-gradient(0deg,#ffffffd9,transparent)}
 .fixed-cta a{pointer-events:auto;width:52px;height:52px;display:flex;align-items:center;justify-content:center;border:2px solid #fff;border-radius:50%;color:#fff;font-size:1.45rem;text-decoration:none;box-shadow:0 3px 12px #18304944}
-.fixed-cta .wa{background:var(--wa)}.fixed-cta .book{background:var(--sky);font-size:1.3rem}
+.fixed-cta .wa{background:var(--wa)}.fixed-cta .tel{background:#154f7c}.fixed-cta .book{background:var(--sky);font-size:1.3rem}
 .fixed-cta a:focus-visible,.nav a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media(max-width:520px){header{padding-top:18px}.brand img{width:44px;height:44px}.fixed-cta a{width:46px;height:46px;font-size:1.25rem}.fixed-cta .book{font-size:1.15rem}.btn{width:100%}}
 .links-list{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}.links-list a{display:inline-block;padding:8px 14px;border-radius:999px;background:var(--cloud);color:var(--sky);font-weight:800;text-decoration:none}
@@ -185,9 +185,10 @@ footer p{margin:4px 0}
 </section>
 </main>
 <footer><p><strong>PLUMBER &amp; TUKANG BUMBUNG</strong></p><p>Shah Alam | Taman Sri Muda | Klang</p><p>Kuala Lumpur &amp; Selangor</p></footer>
-<div class="fixed-cta" aria-label="Hubungi atau tempah servis"><a class="wa" href="https://wa.me/601121290194?text=Salam%2C%20saya%20nak%20tanya%20servis%20tukang%20bumbung%20di%20Shah%20Alam.%0A%0AKawasan%2Ftaman%3A%20%0AMasalah%20bumbung%3A%20%0A%28Saya%20hantar%20gambar%20selepas%20ini%29" aria-label="Hubungi tukang bumbung melalui WhatsApp" title="WhatsApp">☏</a><a class="book" href="/#booking" aria-label="Tempah servis" title="Booking">▣</a></div>
+<div class="fixed-cta" aria-label="Hubungi atau tempah servis"><a class="wa" href="https://wa.me/601121290194?text=Salam%2C%20saya%20nak%20tanya%20servis%20tukang%20bumbung%20di%20Shah%20Alam.%0A%0AKawasan%2Ftaman%3A%20%0AMasalah%20bumbung%3A%20%0A%28Saya%20hantar%20gambar%20selepas%20ini%29" aria-label="Hubungi tukang bumbung melalui WhatsApp" title="WhatsApp">💬</a><a class="tel" href="tel:+601121290194" aria-label="Telefon Dody Plumber 011-2129 0194" title="Telefon">📞</a><a class="book" href="/#booking" aria-label="Tempah servis" title="Booking">▣</a></div>
 <script>
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"]');if(a&&typeof gtag==='function'){gtag('event','minta_sebut_harga');}});
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('a[href^="tel:"]');if(t&&typeof gtag==='function'){gtag('event','klik_telefon');}});
 </script>
 </body>
 </html>
