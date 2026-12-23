@@ -202,6 +202,8 @@
     <a class="back" href="/">← Kembali ke Halaman Utama</a>
   </main>
 
+<!-- Butang Telefon terapung -->
+<a class="tel-terapung" href="tel:+601121290194" aria-label="Telefon Dody Plumber 011-2129 0194">📞 Telefon</a>
 <!-- Butang WhatsApp terapung -->
 <style>
 .wa-terapung{position:fixed;right:16px;bottom:16px;z-index:9000;display:flex;align-items:center;gap:8px;background:#1fa855;color:#fff;font:700 15px/1 Arial,sans-serif;text-decoration:none;padding:13px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);animation:wa-denyut 2.5s ease-in-out infinite}
@@ -210,6 +212,10 @@
 .wa-terapung svg{width:22px;height:22px;flex-shrink:0}
 @keyframes wa-denyut{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
 @media (prefers-reduced-motion:reduce){.wa-terapung{animation:none}}
+.tel-terapung{position:fixed;right:16px;bottom:76px;z-index:9000;display:flex;align-items:center;gap:8px;background:#154f7c;color:#fff;font:700 15px/1 Arial,sans-serif;text-decoration:none;padding:13px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.tel-terapung:hover{background:#103958}
+.hero-tel{margin:10px 0 0}
+.hero-tel a{display:inline-block;color:#fff;font-size:clamp(18px,3vw,22px);font-weight:700;text-decoration:none;text-shadow:0 2px 6px rgba(0,0,0,.6)}
 body{padding-bottom:72px}
 </style>
 <a class="wa-terapung" href="https://wa.me/601121290194?text=Salam%2C%20saya%20nak%20tanya%20tentang%20servis%20plumber.%20Lokasi%20saya%3A%20" target="_blank" rel="noopener" aria-label="WhatsApp Dody Plumber">
@@ -217,6 +223,7 @@ body{padding-bottom:72px}
 WhatsApp Kami</a>
 <script>
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"]');if(a&&typeof gtag==='function'){gtag('event','minta_sebut_harga');}});
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('a[href^="tel:"]');if(t&&typeof gtag==='function'){gtag('event','klik_telefon');}});
 </script>
 </body>
 </html>
