@@ -192,7 +192,9 @@ header{background:#154f7c;color:#fff;padding:14px 18px;position:sticky;top:0;z-i
 
 /* KAWASAN */
 .kawasan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.kawasan-grid a{background:#0756a8;color:#fff;padding:14px 8px;border-radius:10px;text-align:center;text-decoration:none;font-weight:bold;display:flex;align-items:center;justify-content:center;line-height:1.35}
+.kawasan-grid a{background:#0756a8;color:#fff;padding:14px 8px;border-radius:10px;text-align:center;text-decoration:none;font-weight:bold;display:flex;align-items:center;justify-content:center;line-height:1.35;min-width:0;overflow-wrap:anywhere}
+@media (max-width:480px){.kawasan-grid{grid-template-columns:1fr}.kawasan-grid a[style*="grid-column"]{grid-column:auto!important}}
+html,body{overflow-x:clip}
 
 /* HARGA */
 .harga-box{max-width:800px;margin:0 auto;background:#fff;border:2px solid #8bc5ed;border-radius:22px;padding:24px;box-shadow:0 4px 12px rgba(0,0,0,.06)}
@@ -476,19 +478,19 @@ footer a{color:#cfe6f7}
     </div>
     <h3 style="color:#154f7c;margin:26px 0 8px;text-align:center;">Plaster Siling, Skim Coat &amp; Cat Ikut Kawasan</h3>
     <div class="kawasan-grid">
-      <a href="plaster-siling-ampang.html">Siling &amp; Cat Ampang</a>
-      <a href="plaster-siling-cheras.html">Siling &amp; Cat Cheras</a>
-      <a href="plaster-siling-setapak.html">Siling &amp; Cat Setapak</a>
-      <a href="plaster-siling-gombak.html">Siling &amp; Cat Gombak</a>
-      <a href="plaster-siling-taman-melawati.html">Siling &amp; Cat Taman Melawati</a>
-      <a href="plaster-siling-selayang-kepong.html">Siling &amp; Cat Selayang &amp; Kepong</a>
-      <a href="plaster-siling-rawang.html">Siling &amp; Cat Rawang</a>
-      <a href="plaster-siling-petaling-jaya.html">Siling &amp; Cat Petaling Jaya</a>
-      <a href="plaster-siling-subang-jaya.html">Siling &amp; Cat Subang Jaya &amp; USJ</a>
-      <a href="plaster-siling-puchong.html">Siling &amp; Cat Puchong</a>
-      <a href="plaster-siling-sri-petaling.html">Siling &amp; Cat Sri Petaling</a>
-      <a href="plaster-siling-bukit-jalil.html">Siling &amp; Cat Bukit Jalil</a>
-      <a href="plaster-siling-shah-alam-klang.html">Siling &amp; Cat Shah Alam &amp; Klang</a>
+      <a href="plaster-siling-ampang.html">Plaster Siling, Skim Coat &amp; Cat Ampang</a>
+      <a href="plaster-siling-cheras.html">Plaster Siling, Skim Coat &amp; Cat Cheras</a>
+      <a href="plaster-siling-setapak.html">Plaster Siling, Skim Coat &amp; Cat Setapak</a>
+      <a href="plaster-siling-gombak.html">Plaster Siling, Skim Coat &amp; Cat Gombak</a>
+      <a href="plaster-siling-taman-melawati.html">Plaster Siling, Skim Coat &amp; Cat Taman Melawati</a>
+      <a href="plaster-siling-selayang-kepong.html">Plaster Siling, Skim Coat &amp; Cat Selayang &amp; Kepong</a>
+      <a href="plaster-siling-rawang.html">Plaster Siling, Skim Coat &amp; Cat Rawang</a>
+      <a href="plaster-siling-petaling-jaya.html">Plaster Siling, Skim Coat &amp; Cat Petaling Jaya</a>
+      <a href="plaster-siling-subang-jaya.html">Plaster Siling, Skim Coat &amp; Cat Subang Jaya &amp; USJ</a>
+      <a href="plaster-siling-puchong.html">Plaster Siling, Skim Coat &amp; Cat Puchong</a>
+      <a href="plaster-siling-sri-petaling.html">Plaster Siling, Skim Coat &amp; Cat Sri Petaling</a>
+      <a href="plaster-siling-bukit-jalil.html">Plaster Siling, Skim Coat &amp; Cat Bukit Jalil</a>
+      <a href="plaster-siling-shah-alam-klang.html">Plaster Siling, Skim Coat &amp; Cat Shah Alam &amp; Klang</a>
       <a href="plaster-siling-skim-coat.html" style="grid-column:1/-1;">Semua Servis Plaster Siling, Skim Coat &amp; Cat →</a>
     </div>
   </div>
