@@ -73,6 +73,7 @@
       background: transparent; border: 0; font-size: 38px; cursor: pointer;
     }
     @media (min-width: 760px) {
+      #video-kerja > div { grid-template-columns:repeat(4,minmax(0,1fr)) !important; }
       .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
       main { padding-top: 48px; }
     }
@@ -323,7 +324,40 @@
     </div>
     <section id="video-kerja">
       <h2 class="section-title">Video Kerja Plaster Siling, Skim Coat &amp; Cat</h2>
-      <p class="video-note">Video kerja plaster siling, skim coat dan cat akan dimasukkan di sini tidak lama lagi. Sementara itu, tekan butang WhatsApp untuk tanya atau hantar gambar siling dan dinding rumah anda.</p>
+      <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;">
+        <div id="video-siling-lbox-led-rumah-teres" style="min-width:0;">
+          <h3>Siling L-box Lampu LED Rumah Teres</h3>
+          <video poster="poster-video-siling-lbox-led-rumah-teres.jpg" controls playsinline preload="none"
+            style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;border-radius:12px;background:#000;">
+            <source src="video-siling-lbox-led-rumah-teres.mp4" type="video/mp4">
+            Pelayar anda tidak menyokong video.
+          </video>
+        </div>
+        <div id="video-siling-lbox-led-kondominium" style="min-width:0;">
+          <h3>Siling L-box Lampu LED Kondominium</h3>
+          <video poster="poster-video-siling-lbox-led-kondominium.jpg" controls playsinline preload="none"
+            style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;border-radius:12px;background:#000;">
+            <source src="video-siling-lbox-led-kondominium.mp4" type="video/mp4">
+            Pelayar anda tidak menyokong video.
+          </video>
+        </div>
+        <div id="video-skim-coat-siling-lbox-lengkung" style="min-width:0;">
+          <h3>Skim Coat Siling L-box Lengkung</h3>
+          <video poster="poster-video-skim-coat-siling-lbox-lengkung.jpg" controls playsinline preload="none"
+            style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;border-radius:12px;background:#000;">
+            <source src="video-skim-coat-siling-lbox-lengkung.mp4" type="video/mp4">
+            Pelayar anda tidak menyokong video.
+          </video>
+        </div>
+        <div id="video-tampal-sambungan-siling" style="min-width:0;">
+          <h3>Tampal Sambungan Siling (Skim Coat)</h3>
+          <video poster="poster-video-tampal-sambungan-siling.jpg" controls playsinline preload="none"
+            style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;border-radius:12px;background:#000;">
+            <source src="video-tampal-sambungan-siling.mp4" type="video/mp4">
+            Pelayar anda tidak menyokong video.
+          </video>
+        </div>
+      </div>
     </section>
   </main>
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Paparan gambar besar">
