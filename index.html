@@ -199,8 +199,8 @@ html,body{overflow-x:clip}
 /* HARGA */
 .harga-box{max-width:800px;margin:0 auto;background:#fff;border:2px solid #8bc5ed;border-radius:22px;padding:24px;box-shadow:0 4px 12px rgba(0,0,0,.06)}
 .harga-box h3{color:#14243d;margin:18px 0 8px}
-.chip-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
-.chip-list span{background:#edf6fc;border:1px solid #acd2e9;border-radius:20px;padding:6px 12px;font-weight:bold;font-size:14px}
+.chip-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;padding:0;list-style:none}
+.chip-list li{background:#edf6fc;border:1px solid #acd2e9;border-radius:20px;padding:6px 12px;font-weight:bold;font-size:14px}
 .faq-item{background:#eff8fe;border:1px solid #acd2e9;border-radius:14px;padding:14px 16px;margin:10px 0}
 .faq-item summary{font-weight:bold;cursor:pointer;line-height:1.6}
 .faq-item p{margin:8px 0 0}
@@ -295,7 +295,7 @@ footer a{color:#cfe6f7}
     <div class="buttons">
       <a class="btn btn-wa" href="https://wa.me/601121290194?text=Salam%2C%20saya%20ingin%20bertanya%20tentang%20servis%20plumber." target="_blank" rel="noopener">💬 WhatsApp Sekarang</a>
       <a class="btn btn-oren" href="https://wa.me/601121290194?text=Salam%2C%20saya%20nak%20tanya%20harga%20servis.%0AMasalah%3A%20%0ALokasi%3A%20" target="_blank" rel="noopener">💰 Tanya Harga</a>
-      <a class="btn btn-biru" href="#booking">📅 Booking</a>
+      <a class="btn btn-biru" href="#booking">📅 Tempahan</a>
       <a class="btn btn-putih" href="#servis">🔧 Servis Kami</a>
     </div>
 
@@ -372,7 +372,7 @@ footer a{color:#cfe6f7}
     <div class="card">
       <img src="kerja-plaster-siling-1.jpg" alt="Tukang memasang plaster board pada rangka besi siling" loading="lazy">
       <h3>🏗️ Plaster Siling, Skim Coat &amp; Cat</h3>
-      <p>Pasang siling plaster board, skim coat dinding dan cat sampai siap oleh team yang sama. Siling rosak kena air bocor pun kami baiki.</p>
+      <p>Pasang siling plaster board, skim coat dinding dan cat sampai siap oleh pasukan yang sama. Siling rosak kena air bocor pun kami baiki.</p>
       <div class="card-links"><a class="btn btn-biru" href="plaster-siling-skim-coat.html">Lihat Butiran →</a><a class="btn btn-putih" href="galeri-plaster-siling.html">🖼️ Galeri</a></div>
     </div>
   </div>
@@ -384,7 +384,7 @@ footer a{color:#cfe6f7}
     <h2 class="section-title">Kenapa Pilih Kami?</h2>
     <div class="grid">
       <div class="card"><h3>🛠️ Pelbagai Kemahiran</h3><p>Servis paip dan pembaikan rumah dalam satu perkhidmatan.</p></div>
-      <div class="card"><h3>💬 Mudah Dihubungi</h3><p>Panggilan &amp; WhatsApp dijawab <strong>24 jam</strong>, setiap hari.</p></div>
+      <div class="card"><h3>💬 Mudah Dihubungi</h3><p>Panggilan &amp; WhatsApp dijawab <strong>24 jam</strong>. Waktu kerja di lokasi <strong>8 pagi – 10 malam</strong>, setiap hari.</p></div>
       <div class="card"><h3>📋 Sebut Harga Dahulu</h3><p>Bincang masalah dan dapatkan sebut harga melalui WhatsApp sebelum kerja dimulakan.</p></div>
     </div>
   </div>
@@ -436,7 +436,7 @@ footer a{color:#cfe6f7}
 <!-- GALERI PLASTER SILING -->
 <section class="section" id="galeri-plaster-siling">
   <h2 class="section-title">Galeri Plaster Siling, Skim Coat &amp; Cat</h2>
-  <p class="section-desc">Foto kerja siling L-box, lampu LED dan skim coat team kami. Leret ke tepi untuk lihat lagi.</p>
+  <p class="section-desc">Foto kerja siling L-box, lampu LED dan skim coat pasukan kami. Leret ke tepi untuk lihat lagi.</p>
 
   <div class="slider">
     <a href="galeri-plaster-siling.html"><img src="kerja-siling-lbox-led-chandelier.jpg" alt="Siling L-box dengan lampu LED dan chandelier" loading="lazy"></a>
@@ -534,7 +534,7 @@ footer a{color:#cfe6f7}
     <p><strong>Setiap kerja berbeza.</strong> Harga bergantung pada punca masalah, bahan, akses ke tempat kerja dan lokasi rumah anda. Sebab itu kami beri sebut harga terus kepada anda melalui WhatsApp — tiada caj tersembunyi.</p>
 
     <p class="center" style="margin:18px 0;">
-      <a class="btn btn-wa" style="font-size:17px;padding:15px 24px;" href="https://wa.me/601121290194?text=Salam%2C%20saya%20nak%20tanya%20harga%20servis.%0AMasalah%3A%20%0ALokasi%3A%20" target="_blank" rel="noopener">💬 WhatsApp Owner untuk Harga</a>
+      <a class="btn btn-wa" style="font-size:17px;padding:15px 24px;" href="https://wa.me/601121290194?text=Salam%2C%20saya%20nak%20tanya%20harga%20servis.%0AMasalah%3A%20%0ALokasi%3A%20" target="_blank" rel="noopener">💬 WhatsApp Pemilik untuk Harga</a>
     </p>
 
     <h3>Cara dapatkan sebut harga</h3>
@@ -554,15 +554,24 @@ footer a{color:#cfe6f7}
 
     <h3>Kawasan tanpa caj transport</h3>
     <p>Percuma caj pengangkutan dalam radius 10 km dari Kg Klang Gates Baru:</p>
-    <div class="chip-list">
-      <span>Kg Klang Gates Baru</span><span>Taman Melawati</span><span>Wangsa Melawati</span><span>Wangsa Maju</span><span>Taman Melati</span><span>Desa Melawati</span><span>Ukay Perdana</span><span>Kampung Pasir</span><span>Gombak Setia</span><span>Taman Bunga Raya</span>
-    </div>
+    <ul class="chip-list">
+      <li>Kg Klang Gates Baru</li>
+      <li>Taman Melawati</li>
+      <li>Wangsa Melawati</li>
+      <li>Wangsa Maju</li>
+      <li>Taman Melati</li>
+      <li>Desa Melawati</li>
+      <li>Ukay Perdana</li>
+      <li>Kampung Pasir</li>
+      <li>Gombak Setia</li>
+      <li>Taman Bunga Raya</li>
+    </ul>
     <p>Kawasan luar radius ini dikenakan caj pengangkutan ikut jarak — kami maklumkan dahulu sebelum datang.</p>
 
     <h3>Soalan Lazim</h3>
     <details class="faq-item">
       <summary>Berapa harga servis?</summary>
-      <p>Harga bergantung pada jenis kerja dan keadaan sebenar. Sila WhatsApp owner terus dengan gambar masalah dan lokasi untuk sebut harga yang tepat.</p>
+      <p>Harga bergantung pada jenis kerja dan keadaan sebenar. Sila WhatsApp pemilik terus dengan gambar masalah dan lokasi untuk sebut harga yang tepat.</p>
     </details>
     <details class="faq-item">
       <summary>Boleh dapat sebut harga melalui WhatsApp?</summary>
@@ -592,7 +601,7 @@ footer a{color:#cfe6f7}
       <div><h3>4. Sahkan tarikh</h3><p>Kami hubungi anda untuk sahkan tarikh dan masa lawatan.</p></div>
     </div>
 
-    <form class="booking" onsubmit="event.preventDefault(); const f=this; const msg='BOOKING PLUMBER KL DAN SELANGOR%0A%0ANama: '+encodeURIComponent(f.nama.value)+'%0ATarikh pilihan: '+encodeURIComponent(f.tarikh.value)+'%0AMasa pilihan: '+encodeURIComponent(f.masa.value)+'%0AJenis kerja: '+encodeURIComponent(f.kerja.value)+'%0AAlamat: '+encodeURIComponent(f.alamat.value); if(typeof gtag==='function'){gtag('event','minta_sebut_harga');} window.open('https://wa.me/601121290194?text='+msg,'_blank');">
+    <form class="booking" onsubmit="event.preventDefault(); const f=this; const msg='TEMPAHAN PLUMBER KL DAN SELANGOR%0A%0ANama: '+encodeURIComponent(f.nama.value)+'%0ATarikh pilihan: '+encodeURIComponent(f.tarikh.value)+'%0AMasa pilihan: '+encodeURIComponent(f.masa.value)+'%0AJenis kerja: '+encodeURIComponent(f.kerja.value)+'%0AAlamat: '+encodeURIComponent(f.alamat.value); if(typeof gtag==='function'){gtag('event','minta_sebut_harga');} window.open('https://wa.me/601121290194?text='+msg,'_blank');">
       <label>Nama pelanggan
         <input name="nama" required>
       </label>
@@ -709,13 +718,13 @@ footer a{color:#cfe6f7}
       const carian = kemaskan(input.value);
       if (!carian) return;
 
-      // Tanya harga? Terus ke WhatsApp owner
+      // Tanya harga? Terus ke WhatsApp pemilik
       if (/\b(harga|berapa|caj|kos|bayar|rm\d*)\b/.test(carian)) {
         const p = document.createElement('p');
-        p.textContent = 'Untuk harga, sila WhatsApp owner terus dengan gambar masalah dan lokasi anda.';
+        p.textContent = 'Untuk harga, sila WhatsApp pemilik terus dengan gambar masalah dan lokasi anda.';
         const a = document.createElement('a');
         a.href = WA_HARGA; a.target = '_blank'; a.rel = 'noopener';
-        a.className = 'btn btn-wa'; a.textContent = '💬 WhatsApp Owner untuk Harga';
+        a.className = 'btn btn-wa'; a.textContent = '💬 WhatsApp Pemilik untuk Harga';
         hasil.append(p, a);
         return;
       }
